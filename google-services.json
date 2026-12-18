@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "290292458090",
+    "firebase_url": "https://whatsapp-bd-4c5dc-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "whatsapp-bd-4c5dc",
+    "storage_bucket": "whatsapp-bd-4c5dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290292458090:android:6226b22f53a9090375e013",
+        "android_client_info": {
+          "package_name": "com.whatsappbd.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "290292458090-tqs1fo8c20rv1v78n8qcsim3kml0ncnf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN-vqxFBI0CWNo_KNAIihZswbRccPBMwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "290292458090-tqs1fo8c20rv1v78n8qcsim3kml0ncnf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
